@@ -16,6 +16,11 @@ import { ProductReveal, ProductRevealProps } from "./components/ProductReveal";
 import { CaptionOverlay, WordCaption } from "./components/CaptionOverlay";
 import { CollageBurst, CollageBurstProps } from "./CollageBurst";
 import { LyricOverlay, LyricOverlayProps } from "./LyricOverlay";
+import {
+  FourteenDayTrap,
+  FourteenDayTrapProps,
+} from "./compositions/FourteenDayTrap";
+import fourteenDayProps from "./fourteen-day-props.json";
 
 // ---------------------------------------------------------------------------
 // Theme System — prevents every video from looking like dark fintech
@@ -329,6 +334,15 @@ export const Root: React.FC = () => {
           fadeOutSeconds: 1.5,
           overlay: true,
         } as EndTagProps}
+      />
+      <Composition
+        id="FourteenDayTrap"
+        component={FourteenDayTrap as unknown as React.FC<Record<string, unknown>>}
+        durationInFrames={fourteenDayProps.durationInFrames}
+        fps={fourteenDayProps.fps}
+        width={1920}
+        height={1080}
+        defaultProps={fourteenDayProps as unknown as Record<string, unknown>}
       />
     </>
   );

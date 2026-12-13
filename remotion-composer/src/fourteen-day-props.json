@@ -1,0 +1,188 @@
+{
+  "fps": 30,
+  "durationInFrames": 2615,
+  "totalSec": 87.166,
+  "titleStartFrame": 2531,
+  "audioFile": "v9_master_audio.m4a",
+  "beats": {
+    "b01_hook": {
+      "startSec": 0.25,
+      "endSec": 4.114,
+      "startFrame": 8,
+      "endFrame": 123
+    },
+    "b02_inflate": {
+      "startSec": 4.434,
+      "endSec": 13.002,
+      "startFrame": 133,
+      "endFrame": 390
+    },
+    "b03_price_reveal": {
+      "startSec": 13.302,
+      "endSec": 16.83,
+      "startFrame": 399,
+      "endFrame": 505
+    },
+    "b04_window": {
+      "startSec": 17.25,
+      "endSec": 24.882,
+      "startFrame": 518,
+      "endFrame": 746
+    },
+    "b05_timer": {
+      "startSec": 25.202,
+      "endSec": 29.426,
+      "startFrame": 756,
+      "endFrame": 883
+    },
+    "b06_refresh": {
+      "startSec": 29.706,
+      "endSec": 35.082,
+      "startFrame": 891,
+      "endFrame": 1052
+    },
+    "b07_eu_audit": {
+      "startSec": 35.462,
+      "endSec": 44.006,
+      "startFrame": 1064,
+      "endFrame": 1320
+    },
+    "b08_bnpl": {
+      "startSec": 44.356,
+      "endSec": 52.06,
+      "startFrame": 1331,
+      "endFrame": 1562
+    },
+    "b09_neuro": {
+      "startSec": 52.38,
+      "endSec": 59.916,
+      "startFrame": 1571,
+      "endFrame": 1797
+    },
+    "b10_hbs": {
+      "startSec": 60.296,
+      "endSec": 65.864,
+      "startFrame": 1809,
+      "endFrame": 1976
+    },
+    "b11_january": {
+      "startSec": 66.184,
+      "endSec": 73.576,
+      "startFrame": 1986,
+      "endFrame": 2207
+    },
+    "b12_open_loop": {
+      "startSec": 73.996,
+      "endSec": 83.716,
+      "startFrame": 2220,
+      "endFrame": 2511
+    }
+  },
+  "captions": [
+    {
+      "text": "Watch this jacket. Last month, it was fifty-nine dollars.",
+      "startFrame": 8,
+      "endFrame": 123
+    },
+    {
+      "text": "Two weeks before Christmas, it quietly climbs to ninety-nine \u2014",
+      "startFrame": 133,
+      "endFrame": 267
+    },
+    {
+      "text": "then slaps a red '40% Off' tag onto the exact same price.",
+      "startFrame": 267,
+      "endFrame": 390
+    },
+    {
+      "text": "Fifty-nine forty. Forty cents more than November.",
+      "startFrame": 399,
+      "endFrame": 505
+    },
+    {
+      "text": "As shipping deadlines close in, your guard drops \u2014",
+      "startFrame": 518,
+      "endFrame": 609
+    },
+    {
+      "text": "and across the US and Europe, a billion-dollar persuasion machine flips on.",
+      "startFrame": 609,
+      "endFrame": 746
+    },
+    {
+      "text": "Right below the price, a timer screams: fourteen minutes left.",
+      "startFrame": 756,
+      "endFrame": 883
+    },
+    {
+      "text": "Hit refresh. The clock snaps right",
+      "startFrame": 891,
+      "endFrame": 967
+    },
+    {
+      "text": "back to fourteen. Every single reload.",
+      "startFrame": 967,
+      "endFrame": 1052
+    },
+    {
+      "text": "European regulators audited nearly four hundred stores \u2014",
+      "startFrame": 1064,
+      "endFrame": 1183
+    },
+    {
+      "text": "and caught thirty-seven percent running dark patterns like this.",
+      "startFrame": 1183,
+      "endFrame": 1320
+    },
+    {
+      "text": "Still hesitating? Instead of ninety-six dollars,",
+      "startFrame": 1331,
+      "endFrame": 1435
+    },
+    {
+      "text": "one glowing button whispers: four payments of twenty-four.",
+      "startFrame": 1435,
+      "endFrame": 1562
+    },
+    {
+      "text": "Neuroscientists call this pain-of-paying suppression.",
+      "startFrame": 1571,
+      "endFrame": 1668
+    },
+    {
+      "text": "The part of your brain that warns you you're losing money... flatlines.",
+      "startFrame": 1668,
+      "endFrame": 1797
+    },
+    {
+      "text": "Harvard researchers found that one button",
+      "startFrame": 1809,
+      "endFrame": 1885
+    },
+    {
+      "text": "lifts spending over twenty percent \u2014 permanently.",
+      "startFrame": 1885,
+      "endFrame": 1976
+    },
+    {
+      "text": "Which is why every January,",
+      "startFrame": 1986,
+      "endFrame": 2039
+    },
+    {
+      "text": "thirty-six percent of shoppers wake up in holiday debt they barely remember approving.",
+      "startFrame": 2039,
+      "endFrame": 2207
+    },
+    {
+      "text": "Five hidden traps are running on your screen right now. And in the next few minutes,",
+      "startFrame": 2220,
+      "endFrame": 2362
+    },
+    {
+      "text": "we're exposing every blueprint \u2014 plus the three-step checkout firewall that breaks them.",
+      "startFrame": 2362,
+      "endFrame": 2511
+    }
+  ]
+}
